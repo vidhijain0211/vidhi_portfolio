@@ -9,5 +9,5 @@ export const personalData = {
   github: 'https://github.com/vidhijain0211',
   linkedIn: 'https://www.linkedin.com/in/vidhijain/',
   leetcode: "https://leetcode.com/vidhijain992/",
-  resume: "https://drive.google.com/file/d/1PL0Z4wMux7cMbQuF17B1fy3m5TtUUyvG/view?usp=drivesdk"
+  resume: "https://drive.google.com/file/d/1fmjpnAIr0kto4g-EYUGrZLUljg8p9wE0/view?usp=drivesdk"
 }
